@@ -72,7 +72,6 @@ export async function middleware(request: NextRequest) {
 
   // Verify the token
   const payload = await verifyToken(token);
-  console.log(payload, "payload", Boolean(payload));
   // If token is invalid or expired, redirect to login
   if (!payload) {
     // Clear the invalid token
