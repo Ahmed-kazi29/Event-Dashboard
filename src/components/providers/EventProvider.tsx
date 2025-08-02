@@ -248,7 +248,7 @@ export default function EventProvider({ children }: EventProviderProps) {
   const contextValue: EventContextType = {
     events,
     filteredAndSortedEvents,
-    searchQuery: searchInput, // Provide immediate input value for UI
+    searchQuery: searchInput,
     sortBy,
     sortDirection,
     filters,

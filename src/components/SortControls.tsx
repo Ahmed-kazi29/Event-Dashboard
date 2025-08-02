@@ -1,6 +1,5 @@
 "use client";
 
-// Simple SVG arrow components
 const ChevronUpIcon = ({ className }: { className: string }) => (
   <svg
     className={className}
